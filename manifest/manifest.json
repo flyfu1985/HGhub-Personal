@@ -1,0 +1,13 @@
+{
+  "name": "HGhub-Plugin-Personal",
+  "description": "HPP 1.0 单文件数据源（个人单站版）",
+  "plugins": [
+    {
+      "id": "huangdou.personal",
+      "name": "黄豆短剧",
+      "version": "1.0.0",
+      "description": "网站入口，仅支持外部浏览器打开，未接入站点 API",
+      "url": "../plugins/huangdou.personal.js"
+    }
+  ]
+}
